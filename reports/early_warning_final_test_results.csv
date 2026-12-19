@@ -1,0 +1,2 @@
+Experiment,Selected Model,Accuracy,Dropout Precision,Dropout Recall,Dropout F1,ROC-AUC
+early_warning,Logistic Regression,0.8953168044077136,0.8741007194244604,0.8556338028169014,0.8647686832740213,0.9405710279778218

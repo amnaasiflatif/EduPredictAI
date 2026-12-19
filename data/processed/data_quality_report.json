@@ -1,0 +1,31 @@
+{
+  "pakistan_cleaning": {
+    "raw_rows": 2018,
+    "dirty_labels_fixed": 1,
+    "duplicate_student_ids": 232,
+    "exact_duplicate_rows_removed": 18,
+    "clean_rows": 2000
+  },
+  "records_by_source": {
+    "Portugal": 3630,
+    "Pakistan": 1360
+  },
+  "train_records": 3992,
+  "test_records": 998,
+  "train_by_source": {
+    "Portugal": 2904,
+    "Pakistan": 1088
+  },
+  "test_by_source": {
+    "Portugal": 726,
+    "Pakistan": 272
+  },
+  "graduated_rate_by_source": {
+    "Pakistan": 0.5169,
+    "Portugal": 0.6085
+  },
+  "stages": {
+    "early_warning": "Early Warning (after Semester 1)",
+    "later_stage": "Progress Review (after Semester 2)"
+  }
+}

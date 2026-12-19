@@ -1,0 +1,21 @@
+Stage,Model,Training data,Portugal CV ROC-AUC,Pakistan CV ROC-AUC
+early_warning,Logistic Regression,Portugal only,0.9326887729488785,
+early_warning,Logistic Regression,Portugal + Pakistan (Pakistan weight 0.25),0.9317249222016837,0.5009110762958009
+early_warning,Logistic Regression,Portugal + Pakistan (Pakistan weight 0.5),0.9305476190463514,0.5016141967366183
+early_warning,Logistic Regression,Portugal + Pakistan (Pakistan weight 1.0),0.9286918515418308,0.5024802190798212
+early_warning,Logistic Regression,Pakistan only,,0.5014088634553147
+early_warning,Gradient Boosting,Portugal only,0.9338286576850935,
+early_warning,Gradient Boosting,Portugal + Pakistan (Pakistan weight 0.25),0.9317900283414577,0.489446556975589
+early_warning,Gradient Boosting,Portugal + Pakistan (Pakistan weight 0.5),0.9309308074537842,0.48631065580513366
+early_warning,Gradient Boosting,Portugal + Pakistan (Pakistan weight 1.0),0.9300479671445092,0.4785208376837823
+early_warning,Gradient Boosting,Pakistan only,,0.4747603210227053
+later_stage,Logistic Regression,Portugal only,0.9516737061604721,
+later_stage,Logistic Regression,Portugal + Pakistan (Pakistan weight 0.25),0.9511031403494853,0.5025898152386297
+later_stage,Logistic Regression,Portugal + Pakistan (Pakistan weight 0.5),0.9504116949916828,0.5011604106331653
+later_stage,Logistic Regression,Portugal + Pakistan (Pakistan weight 1.0),0.9495545634827145,0.5038768397565296
+later_stage,Logistic Regression,Pakistan only,,0.5014088634553147
+later_stage,Gradient Boosting,Portugal only,0.9548191108569789,
+later_stage,Gradient Boosting,Portugal + Pakistan (Pakistan weight 0.25),0.9540303381621413,0.5138953041165969
+later_stage,Gradient Boosting,Portugal + Pakistan (Pakistan weight 0.5),0.9537287772496237,0.5021509454624202
+later_stage,Gradient Boosting,Portugal + Pakistan (Pakistan weight 1.0),0.9529643191091293,0.4856911413257848
+later_stage,Gradient Boosting,Pakistan only,,0.4747603210227053

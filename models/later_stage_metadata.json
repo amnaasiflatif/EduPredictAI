@@ -1,0 +1,134 @@
+{
+  "stage": "later_stage",
+  "title": "Progress Review (after Semester 2)",
+  "selected_model": "Stacked Ensemble",
+  "cv_roc_auc": {
+    "Logistic Regression": 0.9511,
+    "Decision Tree": 0.9409,
+    "Random Forest": 0.9501,
+    "Gradient Boosting": 0.9517,
+    "Support Vector Machine": 0.9513,
+    "Stacked Ensemble": 0.9535
+  },
+  "cv_metric": "ROC-AUC on Portuguese records (Pakistani rows carry no learnable signal)",
+  "decision_threshold": 0.5763,
+  "risk_bands": {
+    "low_below": 0.2,
+    "high_from": 0.576
+  },
+  "test_metrics": {
+    "Accuracy": 0.9063,
+    "Dropout Precision": 0.932,
+    "Dropout Recall": 0.8204,
+    "Dropout F1": 0.8727,
+    "ROC-AUC": 0.9484,
+    "PR-AUC": 0.9493,
+    "Brier": 0.0704
+  },
+  "test_metrics_pooled_all_records": {
+    "Accuracy": 0.7806,
+    "Dropout Precision": 0.7539,
+    "Dropout Recall": 0.7012,
+    "Dropout F1": 0.7266,
+    "ROC-AUC": 0.8901,
+    "PR-AUC": 0.8748,
+    "Brier": 0.1268
+  },
+  "test_metrics_by_source": {
+    "Portugal": {
+      "Accuracy": 0.9063,
+      "Dropout Precision": 0.932,
+      "Dropout Recall": 0.8204,
+      "Dropout F1": 0.8727,
+      "ROC-AUC": 0.9484,
+      "PR-AUC": 0.9493,
+      "Brier": 0.0704,
+      "Records": 726.0
+    },
+    "Pakistan": {
+      "Accuracy": 0.4449,
+      "Dropout Precision": 0.4265,
+      "Dropout Recall": 0.4427,
+      "Dropout F1": 0.4345,
+      "ROC-AUC": 0.4374,
+      "PR-AUC": 0.4391,
+      "Brier": 0.2772,
+      "Records": 272.0
+    }
+  },
+  "training_records": 3992,
+  "training_by_source": {
+    "Portugal": 2904,
+    "Pakistan": 1088
+  },
+  "pakistan_sample_weight": 0.25,
+  "input_columns": [
+    "age",
+    "scholarship",
+    "hostel_resident",
+    "admission_merit_pct",
+    "prior_marks_pct",
+    "fee_defaulter",
+    "evening_programme",
+    "mother_edu",
+    "father_edu",
+    "cgpa",
+    "sem1_courses_registered",
+    "sem1_courses_passed",
+    "sem1_courses_absent",
+    "sem1_semester_gpa",
+    "sem1_pass_rate",
+    "sem1_absent_rate",
+    "sem1_failed_courses",
+    "sem2_courses_registered",
+    "sem2_courses_passed",
+    "sem2_courses_absent",
+    "sem2_semester_gpa",
+    "sem2_pass_rate",
+    "sem2_absent_rate",
+    "sem2_failed_courses",
+    "below_probation_line",
+    "no_course_passed_s1",
+    "gpa_x_pass_rate_s1",
+    "overall_pass_rate",
+    "gpa_trend",
+    "pass_rate_trend",
+    "load_change",
+    "total_failed_courses",
+    "no_registration_s2",
+    "gpa_x_pass_rate_s2",
+    "program_group"
+  ],
+  "best_params": {
+    "Logistic Regression": {
+      "C": 0.6338653441536259,
+      "class_weight": "balanced"
+    },
+    "Decision Tree": {
+      "ccp_alpha": 1.1727009450102244e-05,
+      "class_weight": null,
+      "max_depth": 5,
+      "min_samples_leaf": 46
+    },
+    "Random Forest": {
+      "class_weight": "balanced_subsample",
+      "max_depth": 12,
+      "max_features": 0.20957975133212853,
+      "min_samples_leaf": 3
+    },
+    "Gradient Boosting": {
+      "l2_regularization": 7.8527554947242555,
+      "learning_rate": 0.03418230430246454,
+      "max_depth": 3,
+      "max_iter": 374,
+      "max_leaf_nodes": 24,
+      "min_samples_leaf": 53
+    },
+    "Support Vector Machine": {
+      "C": 1.0765428999336808,
+      "gamma": 0.002607965659809585
+    }
+  },
+  "trained_at": "2026-12-17 15:42",
+  "sklearn_version": "1.9.1"
+}
